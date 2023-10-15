@@ -12,6 +12,6 @@
 4. 231-Kewal Bhadale 
 * Phone no :
 * Email:
-5. 250- Meryen David 
-* Phone no:
-* Email:
+5. 250- Merwyn David 
+* Phone no: 9740525742
+* Email: 01fe23bme046@kletech.ac.in
