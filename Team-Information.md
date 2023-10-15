@@ -15,7 +15,7 @@
 4. 231-Kewal Bhadale 
 *  Roll no. : 231
 *  SRN no. : 01fe23bme066
-*  Email: 01fe23bme0662kletech.ac.in
+*  Email: 01fe23bme066@kletech.ac.in
 5. 250- Merwyn David 
 *  Roll no. : 250
 *  SRN no. : 01fe23bme046
