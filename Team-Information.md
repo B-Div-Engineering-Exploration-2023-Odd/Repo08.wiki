@@ -6,17 +6,17 @@
 *  Email: 01fe23bbt001@kletech.ac.in
 2. 217- Aditi Maradi 
 *  Roll no. : 217
-* SRN no. : 01fe23bme018
-* Email: 01fe23bme018@kletech.ac.in
+*  SRN no. : 01fe23bme018
+*  Email: 01fe23bme018@kletech.ac.in
 3. 230-Jackin Prjawal 
 *  Roll no. :
-* SRN no. : 
-* Email:
+*  SRN no. : 
+*  Email:
 4. 231-Kewal Bhadale 
 *  Roll no. : 231
-* SRN no. : 01fe23bme066
-* Email: 01fe23bme0662kletech.ac.in
+*  SRN no. : 01fe23bme066
+*  Email: 01fe23bme0662kletech.ac.in
 5. 250- Merwyn David 
 *  Roll no. : 250
-* SRN no. : 01fe23bme046
-* Email: 01fe23bme046@kletech.ac.in
+*  SRN no. : 01fe23bme046
+*  Email: 01fe23bme046@kletech.ac.in
