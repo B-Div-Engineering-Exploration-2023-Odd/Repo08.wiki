@@ -1,3 +1,8 @@
+# Need Statement
+It is a project to make a robot which will memorize the path and follow it with ease. This robot can go from one place to another if it has memorized it's path. But the robot will be able to memorize one path at a time. If you want the robot travel from some other path then it will forget the first path and then travel on the new path which it has memorized.
+
+## Client interaction:
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
