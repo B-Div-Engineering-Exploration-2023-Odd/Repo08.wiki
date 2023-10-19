@@ -11,7 +11,7 @@
 3. 230-Jackin Prjawal 
 *  Roll no. : 230
 *  SRN no. : 01fe23bme065
-*  Email: jackinprajwal@gmail.com
+*  Email: 01fe23bme065@gmail.com
 4. 231-Kewal Bhadale 
 *  Roll no. : 231
 *  SRN no. : 01fe23bme066
