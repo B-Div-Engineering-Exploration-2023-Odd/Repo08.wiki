@@ -9,9 +9,9 @@
 *  SRN no. : 01fe23bme018
 *  Email: 01fe23bme018@kletech.ac.in
 3. 230-Jackin Prjawal 
-*  Roll no. :
-*  SRN no. : 
-*  Email:
+*  Roll no. : 230
+*  SRN no. : 01fe23bme065
+*  Email: jackinprajwal@gmail.com
 4. 231-Kewal Bhadale 
 *  Roll no. : 231
 *  SRN no. : 01fe23bme066
