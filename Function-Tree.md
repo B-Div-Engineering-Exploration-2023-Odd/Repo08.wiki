@@ -1,2 +1,1 @@
-
-![image](https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo08/assets/146097021/ac172175-7c01-4608-a294-48b37ddbf047)
+<img width="900" alt="Screenshot 2023-10-25 235059" src="https://github.com/B-Div-Engineering-Exploration-2023-Odd/Repo08/assets/145777471/1b915773-425b-4c1e-8369-97ae13a29274">
