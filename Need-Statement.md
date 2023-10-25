@@ -125,22 +125,24 @@ td
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | What   will be the size of the bot | 1ft   x 1ft x 1ft (Should not exceed) | yes | no | no
+1 | What   will be the size of the bot | 1ft   x 1ft x 1ft (Should not exceed) | no | no | yes
 2 | How   long will the bot will work ? | 3hrs | no | no | yes
 3 | What   do you want the bot to do ? | memorize   its path | no | yes | no
 4 | should   the bot controlled remotely ? | yes   we want it various means like | yes | no | no
 5 | Does   the bot have the ability to dodge the obstacle? | yes   it has the ability to change its direction if it finds to the obstacle | yes | no | no
 6 | Do   You Want The Bot To Change Direction? | yes   i want the bot to change the direction | yes | no | no
 7 | do   you want the bot to identifiy the obstacle? | yes   i want the bot to identify the obstacle and move ahead | yes | no | no
-8 | what   should be the wight of the bot ? | 2.5   kgs | yes | no | no
-9 | what   will be the marterial on which the bot will be travelling ? | smooth   surface or outdoor path | no | no | yes
-10 | what   kind of sensores should be installed? | IR   sensor | yes | no | no
-11 | how   much timeline do we have to complete the project ? | 3   to 4 months | yes | no | no
-12 | what   will the cost of the robot ? | Rs   5000 to Rs 6000 | yes | no | no
-13 | Do   you need speakers for the bot? | No | no | no | yes
-
-
+8 | what   should be the wight of the bot ? | 2.5   kgs | no | no | yes
+9 | what   will be the material on which the bot will be travelling ? | smooth   surface or outdoor path | no | no | yes
+10 | how   much timeline do we have to complete the project ? | 3   to 4 months | no | no | yes
+11 | what   will the cost of the robot ? | Rs   5000 to Rs 6000 | no | no | yes
 
 </body>
 
 </html>
+
+## Identifying Clients Objectives:
+
+
+
+
