@@ -1,2 +1,0 @@
-# Problem Definition: 
-Design a path memorizing robot of dimension 1 ft X 1ftX 1ft, which should be able to go from staring point to the end point as soon as possible and come back to the starting point by memorizing the path. It should be able to indicate about the obstacles to the operator and the user should be able to operate the robot with the help of a mobile application. It should have the ability to work for atleast 3 hrs. 
