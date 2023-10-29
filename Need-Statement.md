@@ -328,7 +328,7 @@ Sl.No | Constraints
 
 ### 1.2 Problem definition version 2 :-
  
-Design a robot which can be controlled remotely and should be able to change direction to dodge obstacles. The dimensions of the machine should be  1ft x 1ft x 1ft and should be abke to run continuously for 3hrs. It should be weighing 2.5 kg and the cost of machine not exceed Rs.6000.
+Design a robot which can be controlled remotely and should be able to change direction to dodge obstacles. The dimensions of the machine should be  1ft x 1ft x 1ft and should be able to run continuously for 3hrs. It should be weighing 2.5 kg and the cost of machine not exceed Rs.6000.
 
 ## 4. Identifying Functions :- 
 
@@ -422,6 +422,9 @@ Sl.No | Functions
 
 
 ### 1.3 Final Problem Statement:-
+
+Design a robot which can memorize a given path. The robot should be able to controlled remotely and change it's directions. The dimensions of the machine should be  1ft x 1ft x 1ft and should be abke to run continuously for 3hrs. It should be weighing 2.5 kg and the cost of machine not exceed Rs.6000.
+
 
 
 
