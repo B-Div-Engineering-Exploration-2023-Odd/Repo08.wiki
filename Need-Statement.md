@@ -1,7 +1,7 @@
 # Need Statements
 It is a project to make a robot which will memorize the path and follow it with ease. This robot can go from one place to another if it has memorized it's path. But the robot will be able to memorize one path at a time. If you want the robot travel from some other path then it will forget the first path and then travel on the new path which it has memorized.
 
-## Client interaction:
+## 1. Client interaction:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -141,7 +141,7 @@ td
 
 </html>
 
-## Identifying Clients Objectives:
+## 2. Identifying Clients Objectives:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -232,10 +232,10 @@ Sl.No | Objectives
 
 </html>
 
-### Problem definition version 1 :-
+### 1.1 Problem definition version 1 :-
  Design a robot which should be controlled remotely and change the directions to dodge the obstacles.
 
-## Identifying Constrains:
+## 3. Identifying Constrains:
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -326,7 +326,7 @@ Sl.No | Constraints
 
 </html>
 
-### Problem definition version 2 :-
+### 1.2 Problem definition version 2 :-
  
 Design a robot which can be controlled remotely and should be able to change direction to dodge obstacles. The dimensions of the machine should be  1ft x 1ft x 1ft and should be abke to run continuously for 3hrs. It should be weighing 2.5 kg and the cost of machine not exceed Rs.6000.
 
