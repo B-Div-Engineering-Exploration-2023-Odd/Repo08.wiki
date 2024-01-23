@@ -16,5 +16,4 @@ Torque = Force*radius = 4.80984 X 0.45 = 2.16423 Ncm
 
 Total Torque= Torque*FOS = 1.5 x 2.16423 = 3.246345 kgcm
 
-## The Motor With rated rpm of -- is required.
-## Calculations
+## The Motor With rated rpm of 60 is required.
